@@ -24,7 +24,7 @@ Writeup for the TryHackMe Advent of Cyber 2026 side-quest challenge: an MP4 that
 
 ## 1. Triage
 
-The provided file is an ordinary MP4 container:
+The provided file is an ordinary MP4 container with one H.264 video stream and one AAC audio stream. The audio track is preserved in `assets/box-office-audio.m4a`:
 
 ```bash
 file Side-quest-day2.mp4
@@ -155,6 +155,7 @@ BCA-BGHCD
 
 ## Files
 
+- `assets/box-office-audio.m4a` — audio track extracted from the challenge MP4
 - `solution/extract_elf.py` — find the hex ELF header in the MP4 and rebuild the executable
 - `solution/solve_sokoban.py` — decrypt the map and solve the push puzzle
 - `solution/emulate_yeti.py` — optional Unicorn-based x86-64 syscall emulator for running the ELF on macOS
