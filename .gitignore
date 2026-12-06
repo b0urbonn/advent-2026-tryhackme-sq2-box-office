@@ -1,0 +1,6 @@
+frames/
+__pycache__/
+*.pyc
+*.elf
+*.mp4
+.DS_Store
